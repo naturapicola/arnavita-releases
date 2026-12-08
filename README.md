@@ -3,7 +3,7 @@
 Canal oficial de distribució pública de binaris APK per a l'aplicació mòbil **ArnaVita** (Gestió Apícola Professional).
 
 - 🌐 **Web Oficial**: [https://arnavita-dev.web.app](https://arnavita-dev.web.app)
-- 📦 **Darrera versió estable**: **v1.28.0**
+- 📦 **Darrera versió estable**: **v1.29.0**
 
 ---
 
@@ -13,7 +13,8 @@ Pots descarregar directament l'arxiu d'instal·lació per al teu telèfon mòbil
 
 | Versió | Fitxer | Estat | Novetats | Enllaç directe |
 | :---: | :---: | :---: | :---: | :---: |
-| **v1.28.0** | arnavita-v1.28.0.apk | 🟢 Estable (Última) | Unificació de tractaments i estoc de magatzems, sincronització multi-explotació i blindatge firestore.rules, flavors Android store/direct, eliminació de compte i Política de Privadesa, multi-llengua CA/ES/EN i 3 modes de tema | [Descarregar APK v1.28.0](https://github.com/naturapicola/arnavita-releases/releases/download/v1.28.0/arnavita-v1.28.0.apk) |
+| **v1.29.0** | arnavita-v1.29.0.apk | 🟢 Estable (Última) | Revisions (Alimentació i Varroa) vinculades bidireccionalment amb els menús i els Llibres Oficials (lots, unitats, estoc); Cens amb detecció d'apiari per GPS i desglossament de 5 estats (Caixes vives, Nuclis vius, Caixes mortes, Nuclis morts, Caixes zanganeres) propagat als apiaris | [Descarregar APK v1.29.0](https://github.com/naturapicola/arnavita-releases/releases/download/v1.29.0/arnavita-v1.29.0.apk) |
+| **v1.28.0** | arnavita-v1.28.0.apk | ⚪ Anterior | Unificació de tractaments i estoc de magatzems, sincronització multi-explotació i blindatge firestore.rules, flavors Android store/direct, eliminació de compte i Política de Privadesa, multi-llengua CA/ES/EN i 3 modes de tema | [Descarregar APK v1.28.0](https://github.com/naturapicola/arnavita-releases/releases/download/v1.28.0/arnavita-v1.28.0.apk) |
 | **v1.14.0** | arnavita-v1.14.0.apk | ⚪ Anterior | 13 Millores d'Apiari i Revisions: rentat Varroa %, fàrmacs DARP Catalunya, alimentació suplementària, amenaces visuals 🐝🐦, icona nucli 5Q, pestanyes web horitzontals, modes mapa OSM/ICGC i dades d'apiari | [Descarregar APK v1.14.0](https://github.com/naturapicola/arnavita-releases/releases/download/v1.14.0/arnavita-v1.14.0.apk) |
 | **v1.13.0** | arnavita-v1.13.0.apk | ⚪ Anterior | ArnaVita Web Desktop Experience (menú lateral persistent a Web >= 900px, layout Master-Detail a 2 panells, efectes HoverEffect i accions en graella) | [Descarregar APK v1.13.0](https://github.com/naturapicola/arnavita-releases/releases/download/v1.13.0/arnavita-v1.13.0.apk) |
 | **v1.12.0** | arnavita-v1.12.0.apk | ⚪ Anterior | Adaptabilitat responsiva Web/Escriptori (Opció 2), graella d'apiaris en 2/3 columnes (>= 660px) i contenidors centrats (maxWidth 1140px) | [Descarregar APK v1.12.0](https://github.com/naturapicola/arnavita-releases/releases/download/v1.12.0/arnavita-v1.12.0.apk) |
